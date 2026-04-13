@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bahan Ajar Pancasila — Kelas 6 SD</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="app">
+
+  <!-- ══════════════════════════════════════
+       HEADER
+  ══════════════════════════════════════ -->
+  <div class="header">
+    <div class="header-icon">🦅</div>
+    <div>
+      <h1>Bahan Ajar Pancasila — Kelas 6 SD</h1>
+      <p>SD Islam Imam Syafi'i · Asesmen Sumatif Akhir Semester Genap</p>
+      <div class="pill">Kerja Sama · Norma · Persatuan · Keberagaman · Nilai Pancasila</div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       TAB BAR
+  ══════════════════════════════════════ -->
+  <div class="tab-bar">
+    <button class="tab active" onclick="goTab('materi', this)">Materi</button>
+    <button class="tab"        onclick="goTab('soal',   this)">Latihan Soal PG</button>
+    <button class="tab"        onclick="goTab('isian',  this)">Latihan Isian</button>
+    <button class="tab"        onclick="goTab('flash',  this)">Flashcard</button>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       SECTION: MATERI
+  ══════════════════════════════════════ -->
+  <div id="tab-materi" class="section active">
+
+    <!-- 1. KERJA SAMA -->
+    <div class="card">
+      <div class="card-title" onclick="toggleCard('body-ks', this.querySelector('.arrow'))">
+        <div class="left">
+          <span>1. Kerja Sama</span>
+          <span class="badge b-blue">Topik 1</span>
+        </div>
+        <span class="arrow open">▶</span>
+      </div>
+      <div class="card-body open" id="body-ks">
+
+        <div class="hl">
+          <strong>Pengertian Kerja Sama</strong><br>
+          Kegiatan yang dilakukan oleh dua orang atau lebih secara bersama-sama untuk mencapai
+          tujuan yang sama. Kerja sama merupakan wujud gotong royong yang menjadi budaya bangsa Indonesia.
+        </div>
+
+        <div class="hl green">
+          <strong>Contoh Kerja Sama di Rumah</strong>
+          <ol class="nlist">
+            <li>Membersihkan rumah bersama seluruh anggota keluarga</li>
+            <li>Memasak bersama ayah/ibu</li>
+            <li>Merapikan dan menata perabotan rumah</li>
+            <li>Merawat tanaman atau hewan peliharaan bersama</li>
+            <li>Membantu adik mengerjakan tugas</li>
+          </ol>
+        </div>
+
+        <div class="hl amber">
+          <strong>Manfaat Kerja Sama</strong>
+          <ol class="nlist">
+            <li>Pekerjaan lebih cepat selesai</li>
+            <li>Beban pekerjaan terasa lebih ringan</li>
+            <li>Mempererat kebersamaan dan persaudaraan</li>
+            <li>Hasil pekerjaan lebih maksimal</li>
+            <li>Melatih sikap saling menghargai dan bertanggung jawab</li>
+          </ol>
+        </div>
+
+        <div class="hl blue">
+          <strong>Contoh Kerja Sama di Sekolah</strong>
+          <ol class="nlist">
+            <li>Kerja bakti membersihkan kelas dan lingkungan sekolah</li>
+            <li>Piket kelas bersama teman sekelompok</li>
+            <li>Belajar kelompok mengerjakan tugas</li>
+            <li>Membuat proyek atau kerajinan bersama</li>
+            <li>Mengikuti lomba olahraga beregu (sepak bola, voli, dll.)</li>
+          </ol>
+        </div>
+
+        <div class="hl purple">
+          <strong>Sikap yang Harus Dimiliki dalam Kerja Sama</strong>
+          <ol class="nlist">
+            <li>Bertanggung jawab terhadap tugas masing-masing</li>
+            <li>Saling menghargai pendapat dan kemampuan orang lain</li>
+            <li>Tidak memaksakan kehendak sendiri</li>
+            <li>Mau mendengarkan pendapat orang lain</li>
+            <li>Tidak hanya mengandalkan orang lain tanpa ikut bekerja</li>
+            <li>Jujur dan terbuka dalam berkomunikasi</li>
+          </ol>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 2. NORMA -->
+    <div class="card">
+      <div class="card-title" onclick="toggleCard('body-norma', this.querySelector('.arrow'))">
+        <div class="left">
+          <span>2. Norma</span>
+          <span class="badge b-green">Topik 2</span>
+        </div>
+        <span class="arrow open">▶</span>
+      </div>
+      <div class="card-body open" id="body-norma">
+
+        <div class="hl">
+          <strong>Pengertian Norma</strong><br>
+          Aturan atau kaidah yang mengatur tingkah laku manusia dalam kehidupan bermasyarakat
+          agar tercipta ketertiban, keamanan, dan keharmonisan.
+        </div>
+
+        <div class="hl green">
+          <strong>Jenis-Jenis Norma</strong>
+          <table class="mat">
+            <tr>
+              <th>Jenis</th>
+              <th>Sumber</th>
+              <th>Sanksi jika Dilanggar</th>
+            </tr>
+            <tr>
+              <td><strong>Norma Agama</strong></td>
+              <td>Wahyu / perintah Tuhan</td>
+              <td>Dosa (hukuman di akhirat)</td>
+            </tr>
+            <tr>
+              <td><strong>Norma Kesusilaan</strong></td>
+              <td>Hati nurani manusia</td>
+              <td>Rasa malu, menyesal, bersalah</td>
+            </tr>
+            <tr>
+              <td><strong>Norma Kesopanan</strong></td>
+              <td>Adat/kebiasaan masyarakat</td>
+              <td>Dikucilkan, dicela masyarakat</td>
+            </tr>
+            <tr>
+              <td><strong>Norma Hukum</strong></td>
+              <td>Negara / undang-undang</td>
+              <td>Denda, kurungan/penjara</td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="hl blue">
+          <strong>Contoh Norma di Sekolah</strong>
+          <ol class="nlist">
+            <li>Memakai seragam sesuai aturan dan jadwal</li>
+            <li>Datang ke sekolah tepat waktu</li>
+            <li>Menghormati guru dan karyawan sekolah</li>
+            <li>Tidak menyontek saat ulangan</li>
+            <li>Menjaga kebersihan kelas dan lingkungan sekolah</li>
+            <li>Meminta izin jika ingin keluar kelas</li>
+          </ol>
+        </div>
+
+        <div class="hl amber">
+          <strong>Manfaat Norma</strong>
+          <ol class="nlist">
+            <li>Menciptakan ketertiban dan keamanan dalam masyarakat</li>
+            <li>Menjaga keharmonisan dan kerukunan antarwarga</li>
+            <li>Melindungi hak setiap anggota masyarakat</li>
+            <li>Menjadi pedoman berperilaku yang baik</li>
+            <li>Mencegah terjadinya konflik dan perpecahan</li>
+          </ol>
+        </div>
+
+        <div class="hl coral">
+          <strong>Akibat Melanggar Norma</strong>
+          <ol class="nlist">
+            <li><strong>Norma Agama:</strong> mendapat dosa, jauh dari ridha Tuhan</li>
+            <li><strong>Norma Kesusilaan:</strong> merasa malu, menyesal, gelisah</li>
+            <li><strong>Norma Kesopanan:</strong> dikucilkan, dicela, dan tidak dihormati masyarakat</li>
+            <li><strong>Norma Hukum:</strong> mendapat sanksi tegas berupa denda atau penjara</li>
+          </ol>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 3. PERSATUAN -->
+    <div class="card">
+      <div class="card-title" onclick="toggleCard('body-persatuan', this.querySelector('.arrow'))">
+        <div class="left">
+          <span>3. Persatuan</span>
+          <span class="badge b-red">Topik 3</span>
+        </div>
+        <span class="arrow open">▶</span>
+      </div>
+      <div class="card-body open" id="body-persatuan">
+
+        <div class="hl">
+          <strong>Arti Persatuan</strong><br>
+          Bersatunya berbagai unsur yang berbeda (suku, agama, ras, budaya) menjadi satu kesatuan
+          yang utuh dan kokoh demi tujuan bersama. Semboyan: <em>"Bhinneka Tunggal Ika"</em> —
+          berbeda-beda tetapi tetap satu jua.
+        </div>
+
+        <div class="hl green">
+          <strong>Contoh Sikap Menjaga Persatuan</strong>
+          <ol class="nlist">
+            <li>Bermain bersama tanpa membeda-bedakan suku, agama, atau ras</li>
+            <li>Menghargai dan menghormati pendapat yang berbeda</li>
+            <li>Bergotong royong dengan semua warga tanpa pilih kasih</li>
+            <li>Mengikuti upacara bendera dengan khidmat bersama</li>
+            <li>Menolong teman yang kesulitan tanpa pandang bulu</li>
+          </ol>
+        </div>
+
+        <div class="hl coral">
+          <strong>Sikap yang TIDAK Menjaga Persatuan</strong>
+          <ol class="nlist">
+            <li>Mengadu domba dan menyebarkan fitnah</li>
+            <li>Membeda-bedakan teman berdasarkan SARA</li>
+            <li>Bersikap fanatik sempit dan menutup diri dari kelompok lain</li>
+            <li>Menolak bergaul dengan orang yang berbeda latar belakang</li>
+            <li>Mengejek budaya, agama, atau adat istiadat orang lain</li>
+          </ol>
+        </div>
+
+        <div class="hl amber">
+          <strong>Manfaat Persatuan</strong>
+          <ol class="nlist">
+            <li>Memperkuat bangsa dari ancaman perpecahan</li>
+            <li>Memperlancar pembangunan nasional</li>
+            <li>Menjaga kedaulatan dan keutuhan negara</li>
+            <li>Menciptakan kedamaian dan keharmonisan masyarakat</li>
+            <li>Membuat Indonesia disegani oleh negara-negara lain</li>
+          </ol>
+        </div>
+
+        <div class="hl blue">
+          <strong>Contoh Persatuan di Sekolah</strong>
+          <ol class="nlist">
+            <li>Seluruh siswa dari berbagai latar belakang mengikuti upacara bendera bersama</li>
+            <li>Kerja bakti membersihkan lingkungan sekolah bersama-sama</li>
+            <li>Belajar kelompok dengan teman berbeda suku dan agama</li>
+            <li>Mengikuti lomba antarkelas dengan semangat sportivitas</li>
+            <li>Merayakan hari besar nasional bersama seluruh warga sekolah</li>
+          </ol>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 4. KEBERAGAMAN -->
+    <div class="card">
+      <div class="card-title" onclick="toggleCard('body-kebera', this.querySelector('.arrow'))">
+        <div class="left">
+          <span>4. Keberagaman</span>
+          <span class="badge b-amber">Topik 4</span>
+        </div>
+        <span class="arrow open">▶</span>
+      </div>
+      <div class="card-body open" id="body-kebera">
+
+        <div class="hl">
+          <strong>Arti Keberagaman</strong><br>
+          Kondisi adanya berbagai macam perbedaan — suku, agama, ras, budaya, bahasa, adat istiadat —
+          yang ada dalam kehidupan masyarakat Indonesia. Keberagaman adalah anugerah yang harus dijaga
+          dan dirawat.
+        </div>
+
+        <div class="hl blue">
+          <strong>Contoh Keberagaman di Indonesia</strong>
+          <ol class="nlist">
+            <li>Lebih dari 300 suku bangsa (Jawa, Sunda, Batak, Bugis, dll.)</li>
+            <li>Lebih dari 700 bahasa daerah yang berbeda-beda</li>
+            <li>6 agama resmi: Islam, Kristen, Katolik, Hindu, Buddha, Konghucu</li>
+            <li>Ribuan adat istiadat dan tradisi budaya yang unik</li>
+            <li>Ratusan jenis pakaian adat, tarian, dan makanan tradisional</li>
+          </ol>
+        </div>
+
+        <div class="hl green">
+          <strong>Sikap Menghargai Perbedaan</strong>
+          <ol class="nlist">
+            <li>Menghormati keyakinan dan cara beribadah orang lain</li>
+            <li>Tidak merendahkan atau mengejek budaya lain</li>
+            <li>Mau berteman dengan semua orang tanpa diskriminasi</li>
+            <li>Menjadikan perbedaan sebagai kekayaan, bukan sumber konflik</li>
+            <li>Belajar dan mengenal budaya daerah lain</li>
+          </ol>
+        </div>
+
+        <div class="hl amber">
+          <strong>Manfaat Keberagaman</strong>
+          <ol class="nlist">
+            <li>Memperkaya budaya dan seni bangsa Indonesia</li>
+            <li>Menjadi daya tarik wisata yang mendatangkan devisa</li>
+            <li>Menambah kekayaan kuliner dan tradisi yang beragam</li>
+            <li>Memperkuat identitas bangsa di mata dunia</li>
+            <li>Menjadi sumber kekuatan nasional jika dikelola dengan baik</li>
+          </ol>
+        </div>
+
+        <div class="hl purple">
+          <strong>Contoh Toleransi dalam Kehidupan Sehari-hari</strong>
+          <ol class="nlist">
+            <li>Menghormati teman yang sedang menjalankan ibadah</li>
+            <li>Tidak mengganggu perayaan hari besar agama lain</li>
+            <li>Mau berteman dan bermain dengan siapa saja</li>
+            <li>Tidak mengejek pakaian adat atau tradisi daerah teman</li>
+            <li>Menghargai pendapat yang berbeda dalam diskusi</li>
+          </ol>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 5. NILAI PANCASILA -->
+    <div class="card">
+      <div class="card-title" onclick="toggleCard('body-pancasila', this.querySelector('.arrow'))">
+        <div class="left">
+          <span>5. Analisis Nilai-Nilai Pancasila</span>
+          <span class="badge b-purple">Topik 5</span>
+        </div>
+        <span class="arrow open">▶</span>
+      </div>
+      <div class="card-body open" id="body-pancasila">
+
+        <div class="hl">
+          <strong>5 Sila Pancasila</strong>
+          <ol class="nlist">
+            <li>Ketuhanan Yang Maha Esa</li>
+            <li>Kemanusiaan yang Adil dan Beradab</li>
+            <li>Persatuan Indonesia</li>
+            <li>Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan</li>
+            <li>Keadilan Sosial bagi Seluruh Rakyat Indonesia</li>
+          </ol>
+        </div>
+
+        <table class="mat">
+          <tr>
+            <th>Sila</th>
+            <th>Lambang</th>
+            <th>Nilai Utama</th>
+            <th>Contoh Penerapan</th>
+          </tr>
+          <tr>
+            <td><strong>Sila ke-1</strong></td>
+            <td>Bintang</td>
+            <td>Ketakwaan kepada Tuhan</td>
+            <td>Berdoa sebelum belajar, menghormati pemeluk agama lain</td>
+          </tr>
+          <tr>
+            <td><strong>Sila ke-2</strong></td>
+            <td>Rantai</td>
+            <td>Kemanusiaan &amp; keadilan</td>
+            <td>Menolong teman tanpa membeda-bedakan, berlaku adil</td>
+          </tr>
+          <tr>
+            <td><strong>Sila ke-3</strong></td>
+            <td>Pohon Beringin</td>
+            <td>Persatuan &amp; gotong royong</td>
+            <td>Kerja bakti bersama, cinta tanah air, bergaul tanpa diskriminasi</td>
+          </tr>
+          <tr>
+            <td><strong>Sila ke-4</strong></td>
+            <td>Kepala Banteng</td>
+            <td>Musyawarah &amp; demokrasi</td>
+            <td>Pemilihan ketua kelas, musyawarah menentukan jadwal piket</td>
+          </tr>
+          <tr>
+            <td><strong>Sila ke-5</strong></td>
+            <td>Padi &amp; Kapas</td>
+            <td>Keadilan sosial</td>
+            <td>Pembagian tugas piket yang adil, tidak pilih kasih</td>
+          </tr>
+        </table>
+
+        <div class="hl teal" style="margin-top:.75rem">
+          <strong>Tips Analisis Soal Nilai Pancasila:</strong><br>
+          Cermati <em>kata kunci</em> dalam soal:<br>
+          &bull; "berdoa / ibadah / agama" → Sila ke-1<br>
+          &bull; "menolong / adil / HAM / kemanusiaan" → Sila ke-2<br>
+          &bull; "gotong royong / kerja bakti / bersatu" → Sila ke-3<br>
+          &bull; "musyawarah / voting / mufakat / demokratis" → Sila ke-4<br>
+          &bull; "adil / merata / tidak pilih kasih / hak sama" → Sila ke-5
+        </div>
+
+      </div>
+    </div>
+
+  </div><!-- /tab-materi -->
+
+  <!-- ══════════════════════════════════════
+       SECTION: SOAL PG
+  ══════════════════════════════════════ -->
+  <div id="tab-soal" class="section">
+
+    <div class="score-bar">
+      <div>
+        <div class="score-num" id="skor-pg">0 / 0</div>
+        <div class="score-lbl">Jawaban benar dari soal yang dikerjakan</div>
+      </div>
+      <button class="reset-btn" onclick="resetPG()">Ulangi Semua</button>
+    </div>
+
+    <div id="pg-list"></div>
+
+  </div><!-- /tab-soal -->
+
+  <!-- ══════════════════════════════════════
+       SECTION: SOAL ISIAN
+  ══════════════════════════════════════ -->
+  <div id="tab-isian" class="section">
+    <div id="isian-list"></div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       SECTION: FLASHCARD
+  ══════════════════════════════════════ -->
+  <div id="tab-flash" class="section">
+
+    <div class="fl-filter" id="fl-filter"></div>
+    <div class="fl-progress" id="fl-progress"></div>
+
+    <div class="fl-card" id="fl-card" onclick="flipCard()">
+      <div class="fl-cat-pill badge" id="fl-cat-pill"></div>
+      <div class="fl-front"  id="fl-front"></div>
+      <div class="fl-back"   id="fl-back"></div>
+      <div class="fl-flip-hint" id="fl-flip-hint">Klik untuk lihat jawaban</div>
+    </div>
+
+    <div class="fl-nav">
+      <button onclick="prevCard()">← Sebelumnya</button>
+      <button onclick="flipCard()">Balik Kartu</button>
+      <button onclick="nextCard()">Selanjutnya →</button>
+    </div>
+
+  </div><!-- /tab-flash -->
+
+</div><!-- /app -->
+
+<script src="script.js"></script>
+</body>
+</html>
